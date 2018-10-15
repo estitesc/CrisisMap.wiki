@@ -47,13 +47,15 @@ Placing this data onto a CrisisMap so that it’s visible for the world to see i
 
 There are a number of existing maps though none of them are comprehensive and some have a strong bias.
 
-First and foremost Open Street Maps provides a powerful existing solution and platform with which to build CrisisMap on top of:
+First and foremost Open Street Maps provides a powerful existing solution and platform with which to build CrisisMap on top of. Here's an example of their web interface viewing Port-au-prince, Haiti:
+
+![](https://i.imgur.com/IntbqC1.png)
 
 https://www.openstreetmap.org/
 
 One very limited example of actual crisis mapping is the “Global Conflict Map” from the Center on Foreign Relations. It’s taking a step in the direction of CrisisMap by providing a global map with point data on crises:
 
-
+![](https://i.imgur.com/5BVKspR.png)
 
 (https://www.cfr.org/interactives/global-conflict-tracker#!/global-conflict-tracker)
 
@@ -61,6 +63,7 @@ However, the data is extremely limited, centrally managed, and highly biased (th
 
 One impressive and inspiring effort is from the team at Gapminder. They have gathered a wealth of data and created web based tools to visualize it. It’s less oriented towards mapping ongoing acute crises and more geared towards showcasing how people are living around the world on average and highlights standard of living discrepancies. 
 
+![](https://i.imgur.com/Z33rqol.png)
 
 (https://www.gapminder.org)
 
